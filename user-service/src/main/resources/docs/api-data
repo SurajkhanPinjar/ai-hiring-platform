@@ -1,0 +1,22 @@
+POST http://localhost:8081/api/auth/register
+
+{
+  "name": "Suraj",
+  "email": "suraj@test.com",
+  "password": "password123",
+  "role": "ADMIN"
+}
+
+
+{
+  "token": "jwt-token-here",
+  "message": "User registered successfully"
+}
+
+-----------------------
+
+POST http://localhost:8081/api/auth/login
+{
+  "email": "suraj@test.com",
+  "password": "password123"
+}
